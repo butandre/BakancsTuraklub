@@ -1,0 +1,93 @@
+1. Melyik sablonnal kell létrehozni egy .NET 10-es konzolos alkalmazást a Visual Studióban?
+A) Console App (.NET Framework)
+B) Class Library
+C) Console App **
+D) Windows Forms App
+
+
+2. Az új projekt varázslójában hol választod ki a projekt .NET-verzióját (például .NET 10.0)?
+A) az első lapon, a sablon kiválasztásakor
+B) a második lapon, a projekt nevével együtt
+C) sehol: a Visual Studio mindig a legújabbat használja
+D) a harmadik lapon (Additional information), a Create gomb előtt  **
+
+
+3. A program a bin\Debug\net10.0 mappából fut. Melyik útvonal mutat a projekt data mappájában lévő tours.csv -re?
+A) data\tours.csv
+B) ..\..\..\data\tours.csv **
+C) ..\data\tours.csv
+D) C:\data\tours.csv
+
+
+4. Mi a szerepe ennek a sornak a beolvasó ciklus előtt?
+
+_ = reader.ReadLine();
+
+A) beolvassa és eldobja a fejlécet **
+B) bezárja a fájlt
+C) a fájl utolsó sorát olvassa be
+D) ellenőrzi, hogy létezik-e a fájl
+
+
+5. Mit ír ki a következő kód?
+
+string[] parts = "Szandai vár,Cserhát,2026-03-28".Split(',');
+Console.WriteLine(parts.Length);
+
+A) 1
+B) 2
+C) 3 **
+D) 4
+
+
+6. Mi történik egy magyar beállítású (tizedesvesszőt használó) gépen?
+
+double distance = double.Parse("7.4")
+
+A) a distance értéke 7,4 lesz
+B) a distance értéke 74 lesz
+C) a program FormatException hibával leáll **
+D) a distance értéke 7 lesz
+
+
+7. A Tour osztály nem írja felül ( override ) a ToString() metódust. Mit ír ki a Console.WriteLine(tour); , ha a tour egy Tour típusú
+objektum?
+A) a túra minden adatát, vesszővel elválasztva
+B) az osztály nevét: Tour
+C) semmit, üres sort
+D) a program hibával leáll **
+
+
+8. Mit ad vissza a tours.Max(t => t.Distance) ?
+A) a leghosszabb túrát ( Tour objektumot)
+B) a leghosszabb túra hosszát (számot)
+C) a leghosszabb túra sorszámát a listában
+D) a túrák számát
+
+
+9. A tours listában 30 túra van, öt különböző hegységben. Mi a tours.GroupBy(t => t.Mountain).Count() értéke?
+A) 30
+B) a hegységenkénti darabszámok listája
+C) 6
+D) 5 **
+
+
+10. Melyik kifejezés adja a 2026. március 1-jei dátumot?
+A) new DateTime(2026, 3, 1)
+B) new DateTime(2026-03-01) **
+C) new DateTime(1, 3, 2026)
+D) DateTime.Parse(2026, 3, 1)
+
+
+11. A listában két olyan túra van, amelyre a feltétel igaz. Mi történik a Single(…) és a First(…) hívásakor ugyanezzel a feltétellel?
+A) a Single hibával leáll, a First az első találatot adja
+B) mindkettő az első találatot adja
+C) a Single az utolsó találatot adja, a First az elsőt
+D) a First hibával leáll, a Single az első találatot adja
+
+
+12. A Visual Studio által létrehozott repóban mi nem kerül fel a GitHubra?
+A) a data mappa
+B) a projektfájl ( HikingToursCLI.csproj )
+C) a projekt mappájában lévő .cs fájlok
+D) a bin és az obj mappa **
